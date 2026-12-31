@@ -10,7 +10,7 @@ crons = ["* * * * *"]
 [[d1_databases]]
 binding = "DB"
 database_name = "ziko-db"
-database_id = "PUT-YOUR-DATABASE-ID"
+database_id = "884d27df-30f0-4435-8519-111e33698ad1"
 
 [ai]
 binding = "AI"
